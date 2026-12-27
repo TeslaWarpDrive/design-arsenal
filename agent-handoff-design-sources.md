@@ -1,17 +1,17 @@
 # Design sources
 
-I went through design posts on X, kept the ones worth using, and opened each site to check the license and pricing before adding it. Updated 9 Nov 2026.
+I went through design posts on X, kept the ones worth using, and opened each site to check the license and pricing before adding it. Updated 27 Dec 2026.
 
-This file is the same list as the page. 56 resources.
+This file is the same list as the page. 71 resources.
 
 ## How I use the list
 
 1. **Use them.** When a page needs a component library, an animation kit, a shader, a background, a font, or a color approach, start here. Look elsewhere only when nothing here fits.
 2. **Directly usable** items come with an install line. Check the license before shipping.
 3. **Galleries** are for looking. Use them for layout, footer, call to action, motion, and icon ideas, then build your own. Don't copy their assets.
-4. **Start with the top picks.** For a web page, a strong set is design-taste and AI Design Skills for direction, better-design tokens or UI Layouts for structure, Paper Shaders or Canvas UI for one hero effect, Motion Primitives or Trickle for motion and text, then Land-book, Footer.design, CTA Gallery, 60fps, and Motionin for ideas. Hallmark and the official GSAP skills are the top picks when a page needs a harder taste check or scroll-driven motion.
+4. **Start with the top picks.** For a web page, a strong set is design-taste and AI Design Skills for direction, better-design tokens or UI Layouts for structure, Paper Shaders or Canvas UI for one hero effect, Motion Primitives or Trickle for motion and text, then Land-book, Footer.design, CTA Gallery, 60fps, and Motionin for ideas. Hallmark and the official GSAP skills are the top picks when a page needs a harder taste check or scroll-driven motion. For a cleanup pass, load deslop-ui. For a Remotion video, load the Remotion skills. Motion is the runtime when a page needs springs and CSS is not enough.
 5. **Look.** Anything a person will look at should be striking and polished, never bland. Honor reduced motion, and keep text easy to read over shaders and gradients.
-6. **No purchases.** Several sources have paid tiers (Motionin, Backgrounds Supply, Grainient Pro, Wonderlist, Hyperiux Pro). Use only the free or open-source parts. Shaders Pro, React Bits Pro, and Haikei Pro (marked coming soon) are paid. Leave those tiers alone.
+6. **No purchases.** Several sources have paid tiers (Motionin, Backgrounds Supply, Grainient Pro, Wonderlist, Hyperiux Pro, AffectUI Pro, Motion+). Use only the free or open-source parts. Shaders Pro, React Bits Pro, and Haikei Pro (marked coming soon) are paid. Remotion is free for some uses and paid for others. Leave those tiers alone.
 
 **Left out on purpose.** Coolors, Inter, and the broad directories (SiteInspire, One Page Love, Saaspo, WebInspoo, Landingfolio, Httpster). Scrolltide and the main Refero library, because most of each is paid. SaaS Interface ($39 once), SaaSFrame, and Page Flows. Shader Gradient, because the homepage sells a Framer plugin and the repo had no root LICENSE file. Other skills that repeat Design Taste, Motion Primitives, and the GSAP skills.
 
@@ -161,6 +161,32 @@ This file is the same list as the page. 56 resources.
 - stack: Agent skill; video and sprite assets
 - source post: https://x.com/Y0urDumble/status/2119793194435027220
 - note: Ordinary button and layout motion should stay in CSS, Motion Primitives, or GSAP. This skill says so.
+
+#### Remotion Agent Skills
+- name: Remotion Agent Skills
+- url: https://github.com/remotion-dev/skills
+- category: Agent design skills
+- what it is: Official Remotion skills for coding agents. They cover creating a project, writing compositions, previewing in Studio, rendering, captions, maps, and looking up the Remotion license.
+- when to use it: Before an agent builds a Remotion video, so it follows the current Remotion APIs.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npx skills add remotion-dev/skills
+- license: The skills repo has no LICENSE file. Remotion itself is free for some uses and paid for others. Read https://www.remotion.dev/docs/license before shipping.
+- stack: Agent Skills; Remotion
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: In a Remotion project, npx remotion skills add also works. This is the skill pack, not the Remotion runtime.
+
+#### deslop-ui
+- name: deslop-ui
+- url: https://github.com/gwevans/skills
+- category: Agent design skills
+- what it is: Agent skill that strips common generated-UI tells: extra glow, gradient, and pulsing dots, filler labels, nested borders, color used as decoration, empty KPI tiles, and empty states that never say what the feature is for.
+- when to use it: While building a screen, or after, when the layout looks like a default generated page.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npx skills add gwevans/skills --skill deslop-ui
+- license: MIT
+- stack: Markdown skill
+- source post: https://x.com/gwevans6/status/2136563935797002743
+- note: The skill also bans eyebrow labels, all-caps, and slogans. If the project already has its own design rules, those win.
 
 ### UI kits, components & effects
 
@@ -356,6 +382,136 @@ This file is the same list as the page. 56 resources.
 - stack: Zero-dependency package @samasante/liquid-glass
 - source post: https://x.com/askwhykartik/status/2110346921042657426
 - note: The homepage showed v0.1.0.
+
+#### AffectUI
+- name: AffectUI
+- url: https://github.com/flohoeller/affectui
+- category: UI kits, components & effects
+- what it is: React components for agent screens: tool calls, traces, handoffs, approvals, plus ordinary app pieces. Each free item is one .tsx file. Install with the shadcn CLI or the MCP server. Docs are at affectui.com.
+- when to use it: An agent product that needs tool-call cards, approval rows, or loaders, copied in as source.
+- directly usable for a web page: yes (shadcn registry and an MCP server)
+- install / usage: npx shadcn@latest add https://www.affectui.com/r/tool-call-card.json
+- license: MIT for everything in the repo. AffectUI Pro is a paid one-time purchase, and that source is not in the repo.
+- stack: TypeScript, React 19, shadcn registry, MCP
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Use the free items only. Agent Tree, Trace Waterfall, Agent Inbox, Context Map, and Agent Handoff are Pro.
+
+#### Motion
+- name: Motion
+- url: https://github.com/motiondivision/motion
+- category: UI kits, components & effects
+- what it is: Animation library for React and JavaScript. Springs, scroll-linked motion, and SVG. This is the runtime behind Motion Primitives. Docs are at motion.dev.
+- when to use it: A page needs springs, layout animation, or scroll-linked motion, and CSS is not enough.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install motion
+- license: MIT. Motion+ examples and some AI Kit tools are paid.
+- stack: TypeScript, React, JavaScript
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: This is the Motion library, not Motionin.design, which is already in the catalog. Leave Motion+ unpurchased.
+
+#### Lottie Web
+- name: Lottie Web
+- url: https://github.com/airbnb/lottie-web
+- category: UI kits, components & effects
+- what it is: Plays After Effects animations exported as JSON, on the web, with SVG, canvas, or HTML renderers.
+- when to use it: A designer already has an After Effects animation that should play on the page.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install lottie-web
+- license: MIT
+- stack: JavaScript; Bodymovin JSON
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Honor reduced motion, and keep a still frame for people who turn animation off.
+
+#### Anime.js
+- name: Anime.js
+- url: https://github.com/juliangarnier/anime
+- category: UI kits, components & effects
+- what it is: JavaScript animation engine for CSS, SVG, HTML, canvas, and WebGL. Current npm package is animejs.
+- when to use it: A timeline or staggered animation on a page that is not already using Motion or GSAP.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install animejs
+- license: MIT
+- stack: JavaScript
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Docs are at https://animejs.com/documentation. v4 and v5 changed the API, so do not copy old anime() snippets.
+
+#### Two.js
+- name: Two.js
+- url: https://github.com/jonobr1/two.js
+- category: UI kits, components & effects
+- what it is: 2D drawing API for the web. The same shapes can render to SVG, canvas, or WebGL.
+- when to use it: A diagram, illustration, or simple scene that should stay as vectors.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install two.js
+- license: MIT
+- stack: JavaScript; SVG, canvas, WebGL
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: React 19 apps can use react-two.js. Call dispose when the drawing leaves the page.
+
+#### Konva.js
+- name: Konva.js
+- url: https://github.com/konvajs/konva
+- category: UI kits, components & effects
+- what it is: HTML5 canvas library for interactive graphics: scene graph, events, drag and drop, transforms, and animation. Used for editors, whiteboards, and diagrams.
+- when to use it: A canvas editor or diagram where objects need hit testing and drag.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install konva
+- license: MIT
+- stack: TypeScript, HTML5 canvas
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: React apps usually add react-konva as well. Docs are at https://konvajs.org.
+
+#### TweenJS
+- name: TweenJS
+- url: https://github.com/CreateJS/TweenJS
+- category: UI kits, components & effects
+- what it is: CreateJS tweening library for numeric properties and some CSS styles. Chains tweens, waits, and callbacks.
+- when to use it: A small CreateJS or canvas page that already uses this tween style.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install tweenjs
+- license: MIT
+- stack: JavaScript, CreateJS
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: This is CreateJS TweenJS, not the separate @tweenjs/tween.js package.
+
+#### LUME
+- name: LUME
+- url: https://github.com/lume/lume
+- category: UI kits, components & effects
+- what it is: HTML elements for 3D scenes: lights, cameras, models, and mixed HTML planes, drawn with CSS3D or WebGL.
+- when to use it: A page needs a 3D object or a lit scene without writing a Three.js setup from scratch.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install lume
+- license: MIT
+- stack: TypeScript, custom elements, WebGL
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Docs are at https://docs.lume.io. Give WebGL scenes a still fallback.
+
+#### Shifty
+- name: Shifty
+- url: https://github.com/jeremyckahn/shifty
+- category: UI kits, components & effects
+- what it is: Small TypeScript tweening engine. Tweens numbers on an object and calls back each tick.
+- when to use it: A page needs a tiny tween and does not already have Motion or GSAP.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install shifty
+- license: MIT
+- stack: TypeScript
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Docs are at https://jeremyckahn.github.io/shifty/doc/.
+
+#### Ola
+- name: Ola
+- url: https://github.com/franciscop/ola
+- category: UI kits, components & effects
+- what it is: Smooths number changes over time, so a value eases toward a new target instead of jumping.
+- when to use it: A live number, pointer, or meter that should catch up instead of snapping.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install ola
+- license: MIT
+- stack: JavaScript
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: This interpolates numbers. It does not animate DOM nodes by itself.
 
 ### Inspiration galleries
 
@@ -730,6 +886,45 @@ This file is the same list as the page. 56 resources.
 - stack: Python; desktop app (CUDA/MLX)
 - source post: https://x.com/liambraus/status/2103825720807993573
 - note: The original post (Spanish) didn't link the repo. The author's own first reply did: https://x.com/liambraus/status/2103825725438505434
+
+#### Motion Canvas
+- name: Motion Canvas
+- url: https://github.com/motion-canvas/motion-canvas
+- category: Creative & AI tools
+- what it is: Editor and TypeScript API for animations written as code. Scenes preview in the browser and export as an image sequence or video.
+- when to use it: An explainer or diagram animation that should be edited as code, then exported.
+- directly usable for a web page: no (Animation editor that exports video or image sequences)
+- install / usage: npm init @motion-canvas@latest
+- license: MIT
+- stack: TypeScript, canvas
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: This makes a video or image sequence. It is not a drop-in page animation library.
+
+#### Manim
+- name: Manim
+- url: https://github.com/ManimCommunity/manim
+- category: Creative & AI tools
+- what it is: Community Python engine for mathematical animations. Scenes render to video. There is also a browser try-out at try.manim.community.
+- when to use it: A math or diagram explainer video. Not a page dependency.
+- directly usable for a web page: no (Local animation renderer)
+- install / usage: pip install manim
+- license: MIT
+- stack: Python
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: Use the community edition. Other projects also use the Manim name.
+
+#### gifenc
+- name: gifenc
+- url: https://github.com/mattdesl/gifenc
+- category: Creative & AI tools
+- what it is: Fast JavaScript GIF encoder. Takes frames and writes a GIF in the browser or in Node.
+- when to use it: A page or tool needs to export a short animation as a GIF.
+- directly usable for a web page: yes (npm package)
+- install / usage: npm install gifenc
+- license: MIT
+- stack: JavaScript
+- source post: https://x.com/felixleezd/status/2136972034710392835
+- note: This writes the GIF. It does not draw the frames.
 
 ### Community
 
