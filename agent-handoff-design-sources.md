@@ -2,7 +2,7 @@
 
 I went through design posts on X, kept the ones worth using, and opened each site to check the license and pricing before adding it. Updated 27 Dec 2026.
 
-This file is the same list as the page. 71 resources.
+This file is the same list as the page. 75 resources.
 
 ## How I use the list
 
@@ -11,9 +11,9 @@ This file is the same list as the page. 71 resources.
 3. **Galleries** are for looking. Use them for layout, footer, call to action, motion, and icon ideas, then build your own. Don't copy their assets.
 4. **Start with the top picks.** For a web page, a strong set is design-taste and AI Design Skills for direction, better-design tokens or UI Layouts for structure, Paper Shaders or Canvas UI for one hero effect, Motion Primitives or Trickle for motion and text, then Land-book, Footer.design, CTA Gallery, 60fps, and Motionin for ideas. Hallmark and the official GSAP skills are the top picks when a page needs a harder taste check or scroll-driven motion. For a cleanup pass, load deslop-ui. For a Remotion video, load the Remotion skills. Motion is the runtime when a page needs springs and CSS is not enough.
 5. **Look.** Anything a person will look at should be striking and polished, never bland. Honor reduced motion, and keep text easy to read over shaders and gradients.
-6. **No purchases.** Several sources have paid tiers (Motionin, Backgrounds Supply, Grainient Pro, Wonderlist, Hyperiux Pro, AffectUI Pro, Motion+). Use only the free or open-source parts. Shaders Pro, React Bits Pro, and Haikei Pro (marked coming soon) are paid. Remotion is free for some uses and paid for others. Leave those tiers alone.
+6. **No purchases.** Several sources have paid tiers (Motionin, Backgrounds Supply, Grainient Pro, Wonderlist, Hyperiux Pro, AffectUI Pro, Motion+, UI/UX Pro Max Premium, Transitions.dev Pro). Use only the free or open-source parts. Shaders Pro, React Bits Pro, and Haikei Pro (marked coming soon) are paid. Remotion is free for some uses and paid for others. Leave those tiers alone.
 
-**Left out on purpose.** Coolors, Inter, and the broad directories (SiteInspire, One Page Love, Saaspo, WebInspoo, Landingfolio, Httpster). Scrolltide and the main Refero library, because most of each is paid. SaaS Interface ($39 once), SaaSFrame, and Page Flows. Shader Gradient, because the homepage sells a Framer plugin and the repo had no root LICENSE file. Other skills that repeat Design Taste, Motion Primitives, and the GSAP skills.
+**Left out on purpose.** Coolors, Inter, and the broad directories (SiteInspire, One Page Love, Saaspo, WebInspoo, Landingfolio, Httpster). Scrolltide and the main Refero library, because most of each is paid. SaaS Interface ($39 once), SaaSFrame, and Page Flows. Shader Gradient, because the homepage sells a Framer plugin and the repo had no root LICENSE file. Anthropic's frontend-design skill, which repeats Design Taste.
 
 ## Sources
 
@@ -187,6 +187,58 @@ This file is the same list as the page. 71 resources.
 - stack: Markdown skill
 - source post: https://x.com/gwevans6/status/2136563935797002743
 - note: The skill also bans eyebrow labels, all-caps, and slogans. If the project already has its own design rules, those win.
+
+#### UI/UX Pro Max
+- name: UI/UX Pro Max
+- url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- category: Agent design skills
+- what it is: Design skill with a searchable set of UI styles, palettes, font pairings, chart types, and UX rules. It can also draft a design system from a short brief. Docs are at uupm.cc.
+- when to use it: Before laying out a page, when the agent needs a style, palette, and type pairing instead of a generic default.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npm install -g ui-ux-pro-max-cli && uipro init --ai cursor
+- license: MIT for the public skill. A Premium tier adds brand, logo, and asset work. Leave Premium unused.
+- stack: Markdown skill; Python search scripts; CLI ui-ux-pro-max-cli
+- source post: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- note: Python 3 is required for the search script. This is a different project from Flawless UI/UX.
+
+#### Jakub Krehel Skills
+- name: Jakub Krehel Skills
+- url: https://github.com/jakubkrehel/skills
+- category: Agent design skills
+- what it is: Agent skills for interface work: UI polish, motion, type, color, accessibility, layout, and product writing. better-interface returns one ranked review across those areas.
+- when to use it: When a screen needs a craft pass on type, color, motion, or copy, or a review of a branch.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npx skills add jakubkrehel/skills
+- license: MIT
+- stack: Markdown skills
+- source post: https://github.com/jakubkrehel/skills
+- note: Install one skill with npx skills add jakubkrehel/skills --skill better-ui.
+
+#### Transitions.dev Skill
+- name: Transitions.dev Skill
+- url: https://transitions.dev/skill
+- category: Agent design skills
+- what it is: Motion skills for coding agents. The free library skill covers 51 transitions, with tokens and a reduced-motion guard. Polish, design-system motion, and generative effects are separate skills. Works with Claude Code, Cursor, GitHub Copilot, Codex, and Gemini CLI.
+- when to use it: A page needs a named transition, such as a modal, dropdown, or toast, instead of a made-up CSS animation.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npx skills add Jakubantalik/transitions.dev
+- license: Free transitions and the free skill may be used in personal and commercial projects. Do not redistribute the library as a competing kit. The CLI and Motion Agent are MIT. Pro is $12/mo, or $149 lifetime, and adds 15 more transitions plus React and TypeScript recipes. Business is $59/mo.
+- stack: Agent skills; CSS transitions
+- source post: https://transitions.dev/skill
+- note: Use the free skill. Leave Pro, Business, and the Pro skill unused. Source is at https://github.com/Jakubantalik/transitions.dev.
+
+#### Emil Kowalski Skills
+- name: Emil Kowalski Skills
+- url: https://github.com/emilkowalski/skills
+- category: Agent design skills
+- what it is: Design and engineering skills for coding agents. The main skill is emil-design-eng: whether a piece should animate, then the curve, duration, and exit. Other skills cover gesture, layout shift, and animation review.
+- when to use it: When a component's motion or small UI details need a stricter pass than a generic animation prompt.
+- directly usable for a web page: yes (Agent skill (process/rules))
+- install / usage: npx skills@latest add emilkowalski/skills
+- license: MIT
+- stack: Markdown skills
+- source post: https://github.com/emilkowalski/skills
+- note: Docs are at https://aiforui.dev/skills. Older skill names such as animate were merged into emil-design-eng.
 
 ### UI kits, components & effects
 
